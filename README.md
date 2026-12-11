@@ -10,7 +10,7 @@ This documentation contains implementation details associated with the *guest-ch
 
 ## PRO-Webs downloads by Zen Cart version
 
-Each staging ZIP includes full OPC 2.7.1 and the matching PRO-Webs core and OPC patches. Download the ZIP for your exact store version.
+Each ZIP includes full OPC 2.7.1 and the two PRO-Webs OPC payment patches already applied. Download the ZIP for your exact store version.
 
 | Zen Cart version | Combined ZIP |
 | --- | --- |
@@ -19,9 +19,9 @@ Each staging ZIP includes full OPC 2.7.1 and the matching PRO-Webs core and OPC 
 | 2.1.0 | [PROWEBS-OPC-2.7.1-Zen-Cart-2.1.0.zip](downloads/PROWEBS-OPC-2.7.1-Zen-Cart-2.1.0.zip?raw=1) |
 | 2.2.2 | [PROWEBS-OPC-2.7.1-Zen-Cart-2.2.2.zip](downloads/PROWEBS-OPC-2.7.1-Zen-Cart-2.2.2.zip?raw=1) |
 
-Follow the ZIP's `INSTALL.txt` and the included OPC installation or upgrade instructions. Merge any store-specific customizations before copying the contents of `upload/`. Each ZIP includes the patch diffs and a checksum manifest.
+Follow the ZIP's `INSTALL.txt` and the included OPC installation or upgrade instructions. Merge any store-specific customizations before copying the contents of `upload/`. Each ZIP includes a checksum manifest.
 
-The packages retain the core checkout and coupon patches, update the two OPC payment patches for 2.7.1, and use the guest-success observer from OPC 2.7.1. Test checkout and payment returns on staging before deploying.
+The packages use the guest-success observer from OPC 2.7.1 and include the updated checkout instructions. Existing Zen Cart core patches are managed separately. Test checkout and payment returns on staging before deploying.
 
 ## Overview ##
 

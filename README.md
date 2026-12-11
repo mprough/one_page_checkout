@@ -8,6 +8,21 @@ This documentation contains implementation details associated with the *guest-ch
 1. Supports Zen Cart versions **2.0.0** through 2.2.2.
 5. Validated on PHP versions 8.0 through 8.5.
 
+## PRO-Webs downloads by Zen Cart version
+
+Each staging ZIP includes full OPC 2.7.1 and the matching PRO-Webs core and OPC patches. Download the ZIP for your exact store version.
+
+| Zen Cart version | Combined ZIP |
+| --- | --- |
+| 2.0.0 | [PROWEBS-OPC-2.7.1-Zen-Cart-2.0.0.zip](downloads/PROWEBS-OPC-2.7.1-Zen-Cart-2.0.0.zip?raw=1) |
+| 2.0.1 | [PROWEBS-OPC-2.7.1-Zen-Cart-2.0.1.zip](downloads/PROWEBS-OPC-2.7.1-Zen-Cart-2.0.1.zip?raw=1) |
+| 2.1.0 | [PROWEBS-OPC-2.7.1-Zen-Cart-2.1.0.zip](downloads/PROWEBS-OPC-2.7.1-Zen-Cart-2.1.0.zip?raw=1) |
+| 2.2.2 | [PROWEBS-OPC-2.7.1-Zen-Cart-2.2.2.zip](downloads/PROWEBS-OPC-2.7.1-Zen-Cart-2.2.2.zip?raw=1) |
+
+Follow the ZIP's `INSTALL.txt` and the included OPC installation or upgrade instructions. Merge any store-specific customizations before copying the contents of `upload/`. Each ZIP includes the patch diffs and a checksum manifest.
+
+The packages retain the core checkout and coupon patches, update the two OPC payment patches for 2.7.1, and use the guest-success observer from OPC 2.7.1. Test checkout and payment returns on staging before deploying.
+
 ## Overview ##
 
 v1.0.0 of *One-Page Checkout* enables a Zen Cart store &mdash; without additional fees &mdash; to present an up-to-date checkout experience to its customers. 

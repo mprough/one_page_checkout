@@ -156,7 +156,7 @@ $define = [
     // -----
     // These constants define the instructions that are inserted below the shopping-cart/totals and above the "confirm order" button.
     //
-    'TEXT_CHECKOUT_ONE_INSTRUCTION_LABEL' => 'important', //-Displays as the "legend" value for the fieldset that surrounds the message below
+    'TEXT_CHECKOUT_ONE_INSTRUCTION_LABEL' => 'Important', //-Displays as the "legend" value for the fieldset that surrounds the message below
     'TEXT_CHECKOUT_ONE_INSTRUCTIONS' => 'Please push the button below to send your order, thank you.',      //-Displayed within a set of <p>...</p> tags if not empty
 ];
 return $define;

@@ -860,7 +860,13 @@ jQuery(document).ready(function() {
     {
         zcJS.ajax({
             url: 'ajax.php?act=ajaxOnePageCheckout&method=validateCustomerInfo',
-            data: jQuery('#checkoutOneGuestInfo input, #checkoutOneGuestInfo select').serialize(),
+            // Pass an object so Zen Cart 2.1.0's zcJS.ajax can merge in its session security token.
+            data: jQuery('#checkoutOneGuestInfo input, #checkoutOneGuestInfo select').serializeArray().reduce(function(data, field) {
+                if (field.name !== 'securityToken') {
+                    data[field.name] = field.value;
+                }
+                return data;
+            }, {}),
             timeout: shippingTimeout,
             error: function (jqXHR, textStatus, errorThrown) {
                 if (textStatus === 'timeout') {

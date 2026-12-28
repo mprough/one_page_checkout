@@ -19,11 +19,11 @@ Use the patch matching your installed **OPC version**. These patches prevent sta
 
 Each ZIP contains only `includes/classes/OnePageCheckout.php`. Back up that file first. Extract the matching ZIP in the Zen Cart store root. If your copy is customized, merge the one-line change instead of overwriting it. No database changes are required.
 
-The full installers below are separate downloads. If using one, apply the matching state patch after installation.
+The full installers below already include the shipping state fix. Use the standalone patches only for existing installations that need the fix.
 
 ## PRO-Webs downloads by Zen Cart version
 
-Each ZIP includes full OPC 2.7.1 and the two PRO-Webs OPC payment patches already applied. Download the ZIP for your exact store version.
+Each ZIP includes OPC 2.7.1, both PRO-Webs payment patches and the shipping state fix. Download the ZIP for your exact store version.
 
 | Zen Cart version | Combined ZIP |
 | --- | --- |

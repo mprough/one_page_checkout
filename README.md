@@ -5,7 +5,7 @@ This documentation contains implementation details associated with the *guest-ch
 **Notes:** 
 
 
-1. Supports Zen Cart versions **2.0.0** through 2.2.2.
+1. Supports Zen Cart versions **2.0.0** through 2.2.3.
 5. Validated on PHP versions 8.0 through 8.5.
 
 ## PRO-Webs shipping state patches
@@ -31,6 +31,7 @@ Each ZIP includes OPC 2.7.1, both PRO-Webs payment patches and the shipping stat
 | 2.0.1 | [PROWEBS-OPC-2.7.1-Zen-Cart-2.0.1.zip](downloads/PROWEBS-OPC-2.7.1-Zen-Cart-2.0.1.zip?raw=1) |
 | 2.1.0 | [PROWEBS-OPC-2.7.1-Zen-Cart-2.1.0.zip](downloads/PROWEBS-OPC-2.7.1-Zen-Cart-2.1.0.zip?raw=1) |
 | 2.2.2 | [PROWEBS-OPC-2.7.1-Zen-Cart-2.2.2.zip](downloads/PROWEBS-OPC-2.7.1-Zen-Cart-2.2.2.zip?raw=1) |
+| 2.2.3 | [PROWEBS-OPC-2.7.1-Zen-Cart-2.2.3.zip](downloads/PROWEBS-OPC-2.7.1-Zen-Cart-2.2.3.zip?raw=1) |
 
 Follow the ZIP's `INSTALL.txt` and the included OPC installation or upgrade instructions. Merge any store-specific customizations before copying the contents of `upload/`. Each ZIP includes a checksum manifest.
 

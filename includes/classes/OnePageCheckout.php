@@ -1756,6 +1756,7 @@ class OnePageCheckout extends base
                 if ($found_exact_iso_match === true) {
                     $zone_id = $zone->fields['zone_id'];
                     $zone_name = $zone->fields['zone_name'];
+                    $state = '';
                 } else {
                     $error = true;
                     $error_state_input = true;

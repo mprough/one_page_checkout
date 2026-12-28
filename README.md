@@ -8,6 +8,19 @@ This documentation contains implementation details associated with the *guest-ch
 1. Supports Zen Cart versions **2.0.0** through 2.2.2.
 5. Validated on PHP versions 8.0 through 8.5.
 
+## PRO-Webs shipping state patches
+
+Use the patch matching your installed **OPC version**. These patches prevent stale state or province text from overriding the selected zone when OPC builds an order address.
+
+- [OPC-2.5.4-State-Patch.zip](downloads/OPC-2.5.4-State-Patch.zip?raw=1)
+- [OPC-2.6.3-State-Patch.zip](downloads/OPC-2.6.3-State-Patch.zip?raw=1)
+- [OPC-2.7.0-State-Patch.zip](downloads/OPC-2.7.0-State-Patch.zip?raw=1)
+- [OPC-2.7.1-State-Patch.zip](downloads/OPC-2.7.1-State-Patch.zip?raw=1)
+
+Each ZIP contains only `includes/classes/OnePageCheckout.php`. Back up that file first. Extract the matching ZIP in the Zen Cart store root. If your copy is customized, merge the one-line change instead of overwriting it. No database changes are required.
+
+The full installers below are separate downloads. If using one, apply the matching state patch after installation.
+
 ## PRO-Webs downloads by Zen Cart version
 
 Each ZIP includes full OPC 2.7.1 and the two PRO-Webs OPC payment patches already applied. Download the ZIP for your exact store version.
